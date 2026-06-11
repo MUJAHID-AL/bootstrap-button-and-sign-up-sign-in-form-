@@ -1,0 +1,8 @@
+.nav .btn{
+    align-items: center;
+    border: 2px solid black;
+    height: 250px;
+    justify-content: center;
+    position: absolute;
+    margin: 25px 100px 0  ; 
+}
